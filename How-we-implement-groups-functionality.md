@@ -1,9 +1,9 @@
 Annotation Studio allows users to view both documents and annotations through membership in groups.
 
 We implement the group feature in three elements:
-* Annotator. We add several fields to the annotator data schema. 
-* Annotation Studio. User and Document objects can both be associated with any number of tags, each representing a group.
-* MIT Annotation Data Store supports queries that limit results to annotations to matching values in their groups fields.
+* [Annotator](#Annotator). We add several fields to the annotator data schema. 
+* [Annotation Studio](#AnnotationStudio). User and Document objects can both be associated with any number of tags, each representing a group.
+* [MIT Annotation Data Store](#MITAnnotationDataStore) supports queries that limit results to annotations to matching values in their groups fields.
 
 ###Annotator
 
