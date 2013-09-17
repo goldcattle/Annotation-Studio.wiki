@@ -77,7 +77,7 @@ This is the structure set up by the excellent acts_as_taggable gem, which is inc
 
 ###MIT Annotation Data Store
 
-Finally, on the [MIT Annotation Data Store](https://github.com/hyperstudio/MIT-Annotation-Data-Store), which stores all annotations, in addition to storing annotations, we support queries against those groups and subgroups values.
+Finally, on the [MIT Annotation Data Store](https://github.com/hyperstudio/MIT-Annotation-Data-Store), in addition to storing annotations, we support queries against those groups and subgroups values.
 
 ```
 app.get('/api/search', tokenOK, function (req, res) {
