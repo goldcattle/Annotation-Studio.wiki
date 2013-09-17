@@ -105,3 +105,10 @@ app.get('/api/search', tokenOK, function (req, res) {
 
 }
 ```
+
+This separation of concerns seems to be a good one -- Annotator is agnostic about the user and groups implementation in Annotation Studio, we simply pass group values into the annotation object before storing it, and we use those values in both the front end, and in the data store/API. 
+
+It would be easy in this architecture to implement other schemes, say with three kinds of groups, or with just one, or none.
+
+That's what's suggested by the [Annotator wiki](https://github.com/okfn/annotator/wiki/Permissions-Plugin#permissions), in fact, although we circumvented that approach with our own, since it was not clear to me how to make that one work. 
+
