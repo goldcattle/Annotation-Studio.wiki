@@ -1,9 +1,9 @@
 Annotation Studio allows users to view both documents and annotations through membership in groups.
 
 We implement the group feature in three elements:
-1. Annotator: We add several fields to the annotator data schema. 
-1. Annotation Studio: User and Document objects can both be associated with any number of tags, each representing a group.
-1. MIT Annotation Data Store: Supports queries that limit results to annotations to matching values in their groups fields.
+1. Annotator. We add several fields to the annotator data schema. 
+1. Annotation Studio. User and Document objects can both be associated with any number of tags, each representing a group.
+1. MIT Annotation Data Store supports queries that limit results to annotations to matching values in their groups fields.
 
 ###Annotator
 
@@ -61,16 +61,16 @@ and a ```taggings``` mapping table
 ans_dev=# select id, tag_id, taggable_id, taggable_type, context from taggings;
  id  | tag_id | taggable_id | taggable_type |   context
 -----+--------+-------------+---------------+--------------
-523 |     73 |         172 | User          | rep_subgroup
-525 |     44 |          87 | Document      | rep_group
-526 |     45 |          87 | Document      | rep_group
-527 |     75 |          87 | Document      | rep_group
-528 |     71 |         174 | User          | rep_group
-529 |     75 |         174 | User          | rep_group
-530 |     76 |         174 | User          | rep_subgroup
-531 |     77 |         174 | User          | rep_subgroup
-532 |     71 |         171 | User          | rep_group
-534 |     76 |         175 | User          | rep_subgroup
+ 523 |     73 |         172 | User          | rep_subgroup
+ 525 |     44 |          87 | Document      | rep_group
+ 526 |     45 |          87 | Document      | rep_group
+ 527 |     75 |          87 | Document      | rep_group
+ 528 |     71 |         174 | User          | rep_group
+ 529 |     75 |         174 | User          | rep_group
+ 530 |     76 |         174 | User          | rep_subgroup
+ 531 |     77 |         174 | User          | rep_subgroup
+ 532 |     71 |         171 | User          | rep_group
+ 534 |     76 |         175 | User          | rep_subgroup
 ```
 
 This is the structure set up by the excellent acts_as_taggable gem, which is incorporated as part of our Repertoire Groups gem. Repertoire Groups also provides user roles (like administrator, editor, etc). Tags can be associated with User objects and with Document objects, and can in turn be subgrouped into contexts, in our case, rep_group, and rep_subgroup.
@@ -78,16 +78,16 @@ This is the structure set up by the excellent acts_as_taggable gem, which is inc
 ans_dev=# select id, tag_id, taggable_id, taggable_type, context from taggings;
  id  | tag_id | taggable_id | taggable_type |   context
 -----+--------+-------------+---------------+--------------
-523 |     73 |         172 | User          | rep_subgroup
-525 |     44 |          87 | Document      | rep_group
-526 |     45 |          87 | Document      | rep_group
-527 |     75 |          87 | Document      | rep_group
-528 |     71 |         174 | User          | rep_group
-529 |     75 |         174 | User          | rep_group
-530 |     76 |         174 | User          | rep_subgroup
-531 |     77 |         174 | User          | rep_subgroup
-532 |     71 |         171 | User          | rep_group
-534 |     76 |         175 | User          | rep_subgroup
+ 523 |     73 |         172 | User          | rep_subgroup
+ 525 |     44 |          87 | Document      | rep_group
+ 526 |     45 |          87 | Document      | rep_group
+ 527 |     75 |          87 | Document      | rep_group
+ 528 |     71 |         174 | User          | rep_group
+ 529 |     75 |         174 | User          | rep_group
+ 530 |     76 |         174 | User          | rep_subgroup
+ 531 |     77 |         174 | User          | rep_subgroup
+ 532 |     71 |         171 | User          | rep_group
+ 534 |     76 |         175 | User          | rep_subgroup
 
 ###MIT Annotation Data Store
 
@@ -110,6 +110,8 @@ app.get('/api/search', tokenOK, function (req, res) {
        query.where('groups').in(req.query.groups);
        break;
     case 'admin':
+        // Admins can see everything, so don't limit
+        // results by group and subgroup values in query
        break;
     }
 
