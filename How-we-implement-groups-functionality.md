@@ -43,7 +43,7 @@ Those group values are stored per-user, and are added automatically to all of ea
 
 ###Annotation Studio
 
-In Annotation Studio, we have a ```tags``` table 
+In Annotation Studio, in addition to the users and documents tables, we have a ```tags``` table 
 ```
 ans_dev=# select * from tags;
  id |            name
