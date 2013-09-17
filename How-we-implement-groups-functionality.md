@@ -75,7 +75,7 @@ ans_dev=# select id, tag_id, taggable_id, taggable_type, context from taggings;
 
 This is the structure set up by the excellent acts_as_taggable gem, which is incorporated as part of our Repertoire Groups gem. Repertoire Groups also provides user roles (like administrator, editor, etc). Tags can be associated with User objects and with Document objects, and can in turn be subgrouped into contexts, in our case, rep_group, and rep_subgroup.
 
-[###MIT Annotation Data Store](https://github.com/hyperstudio/MIT-Annotation-Data-Store)
+###[MIT Annotation Data Store](https://github.com/hyperstudio/MIT-Annotation-Data-Store)
 
 Finally, on the Data Store, which stores all annotations, in addition to storing annotations, we support queries against those groups and subgroups values.
 
