@@ -18,13 +18,13 @@ Here is our modified annotation data model. Note the two additions to the schema
     "user": "hyperstudio@mit.edu",
     "username": "HyperStudio",
     "uuid": "1B9D142B",
-    "subgroups": ["test"],
-    "groups": ["21L.705", "test"],
+    "groups": ["21L.705", "CMS.350"], // group students by class, control visibility of documents
+    "subgroups": ["geography", "character development"], // sets of students within classes, for small group work
     "permissions": {
-        "delete": ["hyperstudio@mit.edu"],
-        "update": ["hyperstudio@mit.edu"],
-        "admin": ["hyperstudio@mit.edu"],
-        "read": []
+        "delete": ["hyperstudio@mit.edu"], // who can delete (only authors)
+        "update": ["hyperstudio@mit.edu"], // who can edit (only authors)
+        "admin": ["hyperstudio@mit.edu"], // who can change permissions (only authors)
+        "read": [] // who can view (anyone, overridden by groups settings)
     },
     "tags": [],
     "ranges": [{
