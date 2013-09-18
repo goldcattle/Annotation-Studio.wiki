@@ -24,7 +24,7 @@ Here is our modified annotation data model. Note the two additions to the schema
         "delete": ["hyperstudio@mit.edu"], // who can delete (only authors)
         "update": ["hyperstudio@mit.edu"], // who can edit (only authors)
         "admin": ["hyperstudio@mit.edu"], // who can change permissions (only authors)
-        "read": [] // who can view, in this case anyone who matches the group(s) queried)
+        "read": [] // who can view, in this case anyone who matches the group(s) queried.
     },
     "tags": [],
     "ranges": [{
