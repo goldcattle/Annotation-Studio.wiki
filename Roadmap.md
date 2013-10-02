@@ -11,4 +11,5 @@
 
 ### Spring 2014
 * Light table/card sorter
+* Domain-specific features (citation, categorization, tagging)
 * Other media types as needed (video/audio)
