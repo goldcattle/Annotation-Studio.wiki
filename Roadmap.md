@@ -1,15 +1,17 @@
-### In progress (October 2013)
+### October 2013
 * User dashboard
 * Document upload/converter
-* Sort/filter/search
-* Enhanced groups and permissions
+* Annotation filter/search
+* Fix groups/permissions
 
-### Next up (End of 2013)
+### Rest of 2013
 * Private sandboxes
-* Annotation sets
+* Groups UX improvements
 * Add support for image annotation, via annotorious
 
-### Spring 2014
+### 2014
 * Light table/card sorter
+* Create/save/share annotation sets (layers)
+* Export notes/composition/import cycle
 * Domain-specific features (citation, categorization, tagging)
 * Other media types as needed (video/audio)
