@@ -1,14 +1,14 @@
 ### In progress (October 2013)
-User dashboard
-Document upload/converter
-Sort/filter/search
-Enhanced groups and permissions
+* User dashboard
+* Document upload/converter
+* Sort/filter/search
+* Enhanced groups and permissions
 
 ### Next up (End of 2013)
-Private sandboxes
-Annotation sets
-Add support for image annotation, via annotorious
+* Private sandboxes
+* Annotation sets
+* Add support for image annotation, via annotorious
 
 ### Spring 2014
-Light table/card sorter
-Other media types as needed (video/audio)
+* Light table/card sorter
+* Other media types as needed (video/audio)
