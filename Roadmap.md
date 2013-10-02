@@ -8,6 +8,7 @@
 * Private sandboxes
 * Groups UX improvements
 * Add support for image annotation, via annotorious
+* Package Annotator for use with our data store, within other Rails apps.
 
 ### 2014
 * Light table/card sorter
