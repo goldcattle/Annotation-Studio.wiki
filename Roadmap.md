@@ -1,3 +1,6 @@
+### Overview
+This is a high-level overview of major work underway and planned.
+
 ### October 2013
 * User dashboard
 * Document upload/converter
